@@ -2,7 +2,7 @@
 
 Upcoming Indie Deck-Builder Autobattler game, For The Love of You
 
-Test builds. The current one is indev 1.
+Test builds. The current one is indev 1 fix (Dec 24, 2026). It replaces indev 1, which could crash on Windows when opening a save.
 
 The zips are locked. You need the password from the developer to open them.
 
@@ -14,4 +14,3 @@ The zips are locked. You need the password from the developer to open them.
 ## Good to know
 - If battles lag, set Lighting to Low in Settings.
 - Windows may warn about an unknown publisher because the game isn't signed.
-- If Windows shows a black screen, start the game with --rendering-driver vulkan.
