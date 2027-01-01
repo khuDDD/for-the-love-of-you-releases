@@ -2,7 +2,7 @@
 
 Upcoming Indie Deck-Builder Autobattler game, For The Love of You
 
-Test builds. The newest one is the faster indev 1 from January 1, 2027, in the two zips with 2027-01-01-faster in their names. It draws battles faster and adds aimed cards, a slow motion last blow, saved teams and a practice screen where you pick the enemies. The older builds are still here.
+Test builds. The newest one is indev 1 with Jim in 3D from January 1, 2027, in the two zips with 2027-01-01-3d-jim in their names. Jim, his blue and green versions and their card moves are now in 3D, and it fixes a crash as a battle opened on Low or High lighting. The older builds are still here.
 
 The zips are locked. You need the password from the developer to open them.
 
