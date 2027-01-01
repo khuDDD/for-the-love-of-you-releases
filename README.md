@@ -2,7 +2,7 @@
 
 Upcoming Indie Deck-Builder Autobattler game, For The Love of You
 
-Test builds. The current one is indev 1 dark (Dec 31, 2026). It adds the dark look, new menus and a tougher Battle 3, and still runs lighter on PCs with built-in graphics.
+Test builds. The newest one is indev 1 from January 1, 2027, in the two zips with 2027-01-01 in their names. It adds the black hole sky, new card effects, rain, placing your units, battle goals and practice battles. The older builds are still here.
 
 The zips are locked. You need the password from the developer to open them.
 
